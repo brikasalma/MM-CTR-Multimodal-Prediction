@@ -28,11 +28,11 @@ The final model is a Deep Interest Network (DIN) enriched with temporal and stat
 4. **Ensemble:** Final predictions are the average of 5 models with different random seeds, normalized by a group-wise softmax.
 
 ## Repository contents
-- `FINAL_V4_DIN_Ensemble.ipynb`: final pipeline (V4) with execution outputs.
-- `FINAL_V4_Submission.zip`: final submission file (V4).
-- `mmctr-microlens-x2-pipeline.ipynb`: initial pipeline (V1).
-- `prediction_din_org5.zip`: initial submission file (V1).
+- `01_Baseline_V1.ipynb`: initial pipeline (V1).
+- `01_Submission_V1.zip`: initial submission file (V1).
+- `02_Final_Model_V4.ipynb`: final pipeline (V4) with execution outputs.
+- `02_Submission_V4.zip`: final submission file (V4).
 
 ## Reproducing the results
 1. Download the challenge data from the official competition page.
-2. Run the notebook `FINAL_V4_DIN_Ensemble.ipynb` in order.
+2. Run the notebook `02_Final_Model_V4.ipynb` in order.
