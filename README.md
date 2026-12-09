@@ -39,3 +39,4 @@ The final model (V5) is a Deep Interest Network (DIN) enriched with temporal and
 ## Reproducing the results
 1. Download the challenge data from the official competition page.
 2. Run the notebook `03_Final_Model_V5.ipynb` in order.
+3. ![Graphical Abstract](Graphical_Abstract.png)
